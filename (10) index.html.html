@@ -1,0 +1,1478 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>APU Chemistry Mock Test 10</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500&display=swap">
+<style>
+/* Layout: calm exam-hall page. Sticky bar (timer + section tabs), question column left, numbered palette right. */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --surface-2:#eaeef4; --ink:#16202e; --muted:#566377; --line:#d5dce6;
+  --accent:#1f56c4; --accent-ink:#ffffff; --accent-soft:#e3ecfb;
+  --c1:#1f56c4;--c2:#0f8a8a;--c3:#c9731a;--c4:#7a4fb5;--c5:#6b7a90;
+  --ok:#17743f; --ok-soft:#e2f4e9; --bad:#b3261e; --bad-soft:#fbe7e5; --flag:#a8610a; --flag-soft:#fdf0dc;
+  --font-body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-serif:'IBM Plex Serif',Georgia,'Times New Roman',serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1520; --surface:#162131; --surface-2:#1d2b3e; --ink:#e7edf5; --muted:#9bacc0; --line:#2b3a4f;
+    --accent:#7aa5ff; --accent-ink:#0b1424; --accent-soft:#1b2c4d;
+    --c1:#7aa5ff;--c2:#4fc3c3;--c3:#f0a352;--c4:#b69af0;--c5:#9bacc0;
+    --ok:#5ed08c; --ok-soft:#14301f; --bad:#ff8a80; --bad-soft:#3a1a18; --flag:#f0b25a; --flag-soft:#3a2a10;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1520; --surface:#162131; --surface-2:#1d2b3e; --ink:#e7edf5; --muted:#9bacc0; --line:#2b3a4f;
+  --accent:#7aa5ff; --accent-ink:#0b1424; --accent-soft:#1b2c4d;
+  --c1:#7aa5ff;--c2:#4fc3c3;--c3:#f0a352;--c4:#b69af0;--c5:#9bacc0;
+    --ok:#5ed08c; --ok-soft:#14301f; --bad:#ff8a80; --bad-soft:#3a1a18; --flag:#f0b25a; --flag-soft:#3a2a10;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{max-width:1180px;margin-inline:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.45}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+sub{font-size:.72em;line-height:0}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+.btn{min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font-weight:500}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-quiet{background:transparent}
+.btn:hover:not(:disabled){border-color:var(--accent)}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+
+/* Start */
+.start{max-width:780px;padding-block:44px 80px}
+.eyebrow{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.start h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.12;margin-top:10px;font-weight:600}
+.lede{margin-top:14px;color:var(--muted);max-width:60ch;font-size:1.05rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 24px;margin:28px 0;padding:18px 0;border-block:1px solid var(--line)}
+.facts div{min-width:0}
+.facts dt{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.facts dd{margin:2px 0 0;font-weight:500}
+.scroll-x{overflow-x:auto}
+.plan{width:100%;border-collapse:collapse;font-size:.95rem}
+.plan th,.plan td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.plan th{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.plan td:nth-child(2),.plan td:nth-child(3){white-space:nowrap}
+.notes{margin:24px 0 0;padding-left:20px;display:grid;gap:6px;max-width:64ch}
+.disclaimer{margin-top:20px;padding:12px 14px;background:var(--flag-soft);border-radius:6px;font-size:.92rem;max-width:64ch}
+.start-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.resume{margin-top:28px;padding:16px;background:var(--accent-soft);border-radius:6px;max-width:64ch}
+.resume p{margin-bottom:12px}
+.resume .row{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Exam bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding-block:8px}
+.brand{font-weight:600;flex:1 1 auto;min-width:0}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:.78rem}
+.timer{font-family:var(--font-mono);font-weight:600;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.timer.warn{color:var(--bad)}
+.tabs{display:flex;gap:4px;overflow-x:auto;flex:1 1 100%;order:3;margin-inline:-4px;padding-inline:4px}
+.tab{flex:0 0 auto;min-height:44px;padding:0 14px;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--muted);font-weight:500;white-space:nowrap}
+.tab.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+.tab .cnt{font-family:var(--font-mono);font-size:.8rem;margin-left:4px}
+@media (min-width:900px){.tabs{flex:0 1 auto;order:0}}
+
+.exam-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;padding-block:24px 64px;align-items:start}
+@media (max-width:860px){.exam-grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:0}
+@media (max-width:480px){.card{padding:16px}}
+.qmeta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:16px;font-size:.88rem;color:var(--muted)}
+.flagbtn{min-height:36px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:transparent;font-size:.88rem}
+.flagbtn.on{background:var(--flag-soft);border-color:var(--flag);color:var(--flag);font-weight:600}
+.passage{background:var(--surface-2);border-radius:6px;padding:16px 18px;margin-bottom:18px;font-family:var(--font-serif);line-height:1.75;max-width:72ch}
+.passage .plabel{font-family:var(--font-body);font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:8px}
+.tbl-wrap{overflow-x:auto;margin-bottom:18px}
+.dt{border-collapse:collapse;min-width:260px;font-size:.95rem}
+.dt caption{caption-side:top;text-align:left;font-weight:600;padding-bottom:6px}
+.dt th,.dt td{border:1px solid var(--line);padding:8px 14px;text-align:left}
+.dt thead th{background:var(--surface-2);font-size:.82rem;letter-spacing:.04em}
+.dt tbody th{font-weight:500}
+.dt td.num{font-family:var(--font-mono);text-align:right;font-variant-numeric:tabular-nums}
+.gr{margin:0 0 18px;max-width:520px}
+.gr figcaption{font-weight:600;padding-bottom:8px}
+.gr-row{display:grid;grid-template-columns:92px minmax(0,1fr) 40px;align-items:center;gap:10px;padding:4px 0}
+.gr-l{font-size:.9rem;color:var(--muted)}
+.gr-t{height:20px;background:var(--surface-2);border-radius:3px;overflow:hidden}
+.gr-b{display:block;height:100%;background:var(--accent);border-radius:3px}
+.gr-v{font-family:var(--font-mono);font-weight:600;font-size:.9rem;text-align:right}
+.gg{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:5px 0;align-items:center}
+.gg-b{display:grid;gap:3px;min-width:0}
+.gg-r{display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:10px;align-items:center}
+.gr-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;color:var(--muted);margin:0 0 6px}
+.gr-key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.opt .txt svg{display:block}
+.pie-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:0 0 18px}
+.pie{width:160px;height:160px;border-radius:50%;flex:0 0 auto;border:1px solid var(--line)}
+.pie-leg{list-style:none;margin:0;padding:0;display:grid;gap:6px;min-width:0}
+.pie-leg li{display:flex;align-items:center;gap:10px}
+.pie-leg i{width:14px;height:14px;border-radius:3px;flex:0 0 auto}
+.pie-leg b{font-family:var(--font-mono);font-weight:600;margin-left:auto;padding-left:14px}
+.qtext{font-size:1.12rem;font-weight:500;line-height:1.5;margin-bottom:16px;max-width:68ch}
+.opts{display:grid;gap:10px}
+.opt{position:relative;display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);cursor:pointer;min-width:0}
+.opt:hover{border-color:var(--accent)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt .key{flex:0 0 auto;width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:4px;font-family:var(--font-mono);font-weight:600;font-size:.85rem;color:var(--muted)}
+.opt .txt{min-width:0;overflow-wrap:anywhere;padding-top:2px}
+.opt input:focus-visible + .key{outline:3px solid var(--accent);outline-offset:2px}
+.opt.sel{background:var(--accent-soft);border-color:var(--accent)}
+.opt.sel .key{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.qfoot{margin-top:14px;display:flex;justify-content:flex-start}
+.linkbtn{border:0;background:transparent;color:var(--accent);text-decoration:underline;padding:6px 0;min-height:36px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:16px}
+
+.side{position:sticky;top:calc(env(safe-area-inset-top,0px) + 118px);min-width:0}
+@media (max-width:860px){.side{position:static}}
+.side h2{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+.pal-sec + .pal-sec{margin-top:16px}
+.pal-title{font-size:.88rem;font-weight:600;margin-bottom:8px}
+.pal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.pn{position:relative;min-height:40px;border:1px solid var(--line);border-radius:5px;background:var(--surface);font-family:var(--font-mono);font-weight:500;font-size:.88rem}
+.pn.ans{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pn.flag::after{content:"";position:absolute;top:3px;right:3px;width:9px;height:9px;border-radius:50%;background:var(--flag);box-shadow:0 0 0 2px var(--surface)}
+.pn.cur{outline:2px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin:18px 0;font-size:.82rem;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:8px}
+.sw{width:16px;height:16px;border-radius:4px;border:1px solid var(--line);flex:0 0 auto;position:relative}
+.sw.a{background:var(--accent);border-color:var(--accent)}
+.sw.f::after{content:"";position:absolute;top:2px;right:2px;width:8px;height:8px;border-radius:50%;background:var(--flag)}
+.sw.c{outline:2px solid var(--ink);outline-offset:1px}
+.prog{font-size:.9rem;margin-bottom:12px}
+.side .btn{width:100%}
+
+/* Overlay */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(10,16,26,.55);display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.dialog{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;max-width:460px;width:100%}
+.dialog h2{font-size:1.25rem;margin-bottom:10px}
+.dialog .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* Result */
+.result{padding-block:36px 80px}
+.result h1{font-size:clamp(1.6rem,4.5vw,2.2rem);font-weight:600}
+.banner{margin-top:12px;padding:10px 14px;background:var(--flag-soft);border-radius:6px;max-width:64ch}
+.score{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-top:20px}
+.score .big{font-family:var(--font-mono);font-weight:600;font-size:clamp(2.6rem,9vw,4rem);line-height:1}
+.score .pct{color:var(--muted);font-size:1.1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px 24px;margin:24px 0;padding-block:16px;border-block:1px solid var(--line)}
+.stats dt{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.stats dd{margin:2px 0 0;font-family:var(--font-mono);font-weight:600;font-size:1.3rem}
+.secbars{display:grid;gap:14px;max-width:640px}
+.secrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline}
+.secrow .track{grid-column:1 / -1;height:10px;background:var(--surface-2);border-radius:5px;overflow:hidden}
+.secrow .fill{height:100%;background:var(--accent);border-radius:5px}
+.secrow .v{font-family:var(--font-mono);font-weight:600}
+.focus{margin-top:18px;max-width:64ch}
+.result-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.review-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:40px 0 8px}
+.review-head h2{font-size:1.3rem}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{min-height:40px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--surface)}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rv{padding:20px 0;border-top:1px solid var(--line);max-width:760px}
+.rv-top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:10px;font-size:.88rem;color:var(--muted)}
+.pill{padding:2px 10px;border-radius:999px;font-weight:600;font-size:.8rem}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.pill.skip{background:var(--surface-2);color:var(--muted)}
+.rv details{margin-bottom:12px}
+.rv summary{cursor:pointer;color:var(--accent);min-height:32px}
+.rv .passage{margin-top:8px}
+.rv .opts .opt{cursor:default}
+.rv .opt:hover{border-color:var(--line)}
+.rv .opt.correct{background:var(--ok-soft);border-color:var(--ok)}
+.rv .opt.correct .key{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.rv .opt.wrong{background:var(--bad-soft);border-color:var(--bad)}
+.rv .opt.wrong .key{background:var(--bad);border-color:var(--bad);color:var(--surface)}
+.tag{display:block;font-size:.78rem;font-weight:600;margin-top:2px}
+.opt.correct .tag{color:var(--ok)}
+.opt.wrong .tag{color:var(--bad)}
+.expl{margin-top:12px;padding:12px 14px;background:var(--surface-2);border-radius:6px;font-size:.95rem}
+.expl b{font-weight:600}
+.empty{padding:24px 0;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+
+<main id="start" class="gut">
+  <div class="page start">
+    <p class="eyebrow">Practice paper · unofficial · hard level</p>
+    <h1>APU B.Sc. Chemistry Mock Test 2027 · Set 10</h1>
+    <p class="lede">Paper-pattern mock, second set, built on the style of APU's 2024 to 2026 entrance papers and sample questions. Same pattern as Set 9, with different passages, logic puzzles and charts. Includes a Venn-diagram question and charts with real enrolment data in the style of the 2025 paper.</p>
+
+    <dl class="facts">
+      <div><dt>Duration</dt><dd>3 hours</dd></div>
+      <div><dt>Questions</dt><dd>60, one at a time</dd></div>
+      <div><dt>Marking</dt><dd>1 mark each, no negative marking</dd></div>
+    </dl>
+
+    <div class="scroll-x">
+      <table class="plan">
+        <thead><tr><th scope="col">Section</th><th scope="col">Questions</th><th scope="col">Numbers</th><th scope="col">Covers</th></tr></thead>
+        <tbody>
+          <tr><td>Reading Comprehension</td><td>20</td><td>1–20</td><td>Two passages (mangroves, the first railway) with 5 questions each, error correction, tenses, blanks, sentence meaning, sentence order, vocabulary</td></tr>
+          <tr><td>Quantitative Reasoning</td><td>20</td><td>21–40</td><td>Percentage and units, speed, fractions, average depth trap, work rate, simple interest, necessary and sufficient, must-be-true logic, Venn picture, club puzzle, bar chart, pie chart, grouped bars, mode</td></tr>
+          <tr><td>Domain 3: Science</td><td>20</td><td>41–60</td><td>Distance by Pythagoras, probability, heat conduction, choosing the right graph, surface area, run rate, data sufficiency, cooling curve, order of magnitude, bar graph, flow, paths, seating</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="notes">
+      <li>Move between sections freely and change answers until you submit.</li>
+      <li>Mark a question for review and it gets an amber dot in the palette.</li>
+      <li>Keys: 1 to 4 pick an answer, left and right arrows change question.</li>
+      <li>Progress and the timer are saved in this browser, so a refresh will not reset them.</li>
+      <li>After submitting you get a section-wise score and an explanation for every question.</li>
+    </ul>
+
+    <p class="disclaimer">These are original practice questions written from the exam pattern, not past APU papers. The 1-mark scheme is a practice assumption. Check the official APU website for the latest rules and sample papers.</p>
+
+    <div id="resumeBox" class="resume" hidden>
+      <p id="resumeText"></p>
+      <div class="row">
+        <button type="button" class="btn btn-primary" id="resumeBtn">Resume test</button>
+        <button type="button" class="btn" id="freshBtn">Start a new test</button>
+      </div>
+    </div>
+
+    <div class="start-actions" id="startActions">
+      <button type="button" class="btn btn-primary" id="startBtn">Start the 3-hour test</button>
+    </div>
+  </div>
+</main>
+
+<div id="exam" hidden>
+  <header class="bar">
+    <div class="gut">
+      <div class="page bar-in">
+        <div class="brand">APU Chemistry Mock 10<small id="ansCount"></small></div>
+        <div class="timer" id="timer" role="timer" aria-label="Time left">3:00:00</div>
+        <button type="button" class="btn btn-primary" id="submitBtn">Submit</button>
+        <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+      </div>
+    </div>
+  </header>
+  <div class="gut">
+    <div class="page exam-grid">
+      <section aria-label="Question">
+        <div class="card" id="qCard"></div>
+        <div class="nav">
+          <button type="button" class="btn" id="prevBtn">Previous</button>
+          <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+        </div>
+      </section>
+      <aside class="side card" aria-label="Question palette">
+        <h2>Question palette</h2>
+        <div id="pal"></div>
+        <div class="legend">
+          <span><i class="sw a"></i>Answered</span>
+          <span><i class="sw"></i>Not answered</span>
+          <span><i class="sw f"></i>Marked</span>
+          <span><i class="sw c"></i>Current</span>
+        </div>
+        <button type="button" class="btn" id="submitBtn2">Submit test</button>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<main id="result" class="gut" hidden>
+  <div class="page result">
+    <p class="eyebrow">APU B.Sc. Chemistry Mock Test · Set 10</p>
+    <h1>Your result</h1>
+    <p class="banner" id="autoBanner" hidden>Time ran out, so the test was submitted automatically.</p>
+    <div class="score"><span class="big" id="scoreBig"></span><span class="pct" id="scorePct"></span></div>
+    <dl class="stats" id="stats"></dl>
+    <div class="secbars" id="secBars"></div>
+    <p class="focus" id="focusLine"></p>
+    <div class="result-actions">
+      <button type="button" class="btn btn-primary" id="retakeBtn">Take the test again</button>
+    </div>
+    <div class="review-head">
+      <h2>Review every question</h2>
+      <div class="filters" id="filters">
+        <button type="button" data-f="all" class="on">All</button>
+        <button type="button" data-f="bad">Wrong</button>
+        <button type="button" data-f="skip">Skipped</button>
+      </div>
+    </div>
+    <div id="review"></div>
+  </div>
+</main>
+
+<div id="confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="cTitle" hidden>
+  <div class="dialog">
+    <h2 id="cTitle">Submit the test?</h2>
+    <p id="cBody"></p>
+    <div class="row">
+      <button type="button" class="btn" id="keepBtn">Keep working</button>
+      <button type="button" class="btn btn-primary" id="doSubmit">Submit now</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const SECTIONS=[
+ {
+  "name": "Reading Comprehension",
+  "short": "Reading",
+  "from": 0,
+  "to": 19
+ },
+ {
+  "name": "Quantitative Reasoning",
+  "short": "Quant",
+  "from": 20,
+  "to": 39
+ },
+ {
+  "name": "Domain 3: Science",
+  "short": "Science",
+  "from": 40,
+  "to": 59
+ }
+];
+const PASSAGES={
+ "mang": {
+  "title": "Passage 1 · Trees that stand in the sea",
+  "text": "Along tropical coasts, where rivers meet the sea, grow trees that stand in salty water twice a day. Mangroves have roots that rise above the mud, which let them breathe where the soil holds almost no air. Their tangled roots slow down waves and trap mud, so the shoreline erodes less during storms. Young fish and crabs hide among the roots, which makes mangroves nurseries for coastal fisheries. They also store large quantities of carbon in their mud. For decades, however, mangroves were seen as useless swampland, and large areas were cleared for shrimp farms, ports and housing. Where they have been replanted, villagers report calmer water and better catches, but a planted row of seedlings is not the same as a forest. Success depends on choosing the right species and letting the tide reach the site, since many early replanting efforts failed because seedlings were set where they were never flooded."
+ },
+ "rail": {
+  "title": "Passage 2 · The first railway",
+  "text": "On 16 April 1853, a train carrying invited guests left Bombay and reached Thane, about 34 kilometres away, in roughly an hour. A salute of guns marked the occasion. The railway had been planned for goods as much as for passengers: cotton grown inland had to reach the port quickly if it was to be shipped to the mills of Britain, and the colonial government wanted troops to move fast. Within a few decades the lines had spread across the country, and Indians had begun to use them in large numbers. Third-class carriages were crowded, yet people travelled for work, pilgrimage and trade. Historians point out that railways did not only carry goods and people. They carried news, newspapers and ideas, and made it easier for people from distant regions to meet and organise. The same network that the rulers had built for their own benefit therefore became a means by which the freedom movement spread."
+ }
+};
+const TABLES={};
+const GRAPHS={
+ "absent": {
+  "caption": "Reasons for absence among 5,000 students (%)",
+  "data": [
+   [
+    "Illness",
+    40
+   ],
+   [
+    "Family work",
+    25
+   ],
+   [
+    "Travel",
+    15
+   ],
+   [
+    "Festivals",
+    12
+   ],
+   [
+    "Other",
+    8
+   ]
+  ]
+ },
+ "travel": {
+  "type": "pie",
+  "hide": true,
+  "caption": "How 20 students travel to school",
+  "data": [
+   [
+    "Bus",
+    35
+   ],
+   [
+    "Bicycle",
+    25
+   ],
+   [
+    "Walking",
+    20
+   ],
+   [
+    "Car",
+    15
+   ],
+   [
+    "Other",
+    5
+   ]
+  ]
+ },
+ "enrol": {
+  "type": "group",
+  "series": [
+   "Girls",
+   "Boys"
+  ],
+  "min": 74,
+  "dec": 1,
+  "caption": "Gross enrolment (%) in secondary education, India (bars start at 74%)",
+  "data": [
+   [
+    "2016–17",
+    76.2,
+    76.6
+   ],
+   [
+    "2017–18",
+    76.2,
+    76.7
+   ],
+   [
+    "2018–19",
+    76.9,
+    76.9
+   ],
+   [
+    "2019–20",
+    77.8,
+    78
+   ],
+   [
+    "2020–21",
+    79.5,
+    80.1
+   ],
+   [
+    "2021–22",
+    79.4,
+    79.7
+   ]
+  ]
+ },
+ "carbon": {
+  "caption": "Carbon stored per hectare (tonnes), by ecosystem (approximate values)",
+  "data": [
+   [
+    "Tropical forest",
+    120
+   ],
+   [
+    "Boreal forest",
+    62
+   ],
+   [
+    "Temperate forest",
+    59
+   ],
+   [
+    "Tropical savannah",
+    30
+   ],
+   [
+    "Temperate grassland",
+    7
+   ],
+   [
+    "Cropland",
+    2
+   ]
+  ]
+ }
+};
+const Q=[
+ {
+  "s": 0,
+  "p": "mang",
+  "q": "Which statement best expresses the main idea of the passage?",
+  "o": [
+   "Mangroves should be cleared for shrimp farms.",
+   "Mangroves protect coasts and support wildlife, so they should be protected and replanted with care.",
+   "Planting seedlings always restores a mangrove forest.",
+   "Mangroves grow only in fresh water."
+  ],
+  "e": "The passage describes the benefits of mangroves, the damage done by clearing, and ends with care needed in replanting.",
+  "a": 1
+ },
+ {
+  "s": 0,
+  "p": "mang",
+  "q": "According to the passage, how do the roots that rise above the mud help the trees?",
+  "o": [
+   "They let the trees breathe in soil that holds almost no air.",
+   "They store carbon for the fish.",
+   "They keep the water salty.",
+   "They protect the trees from the sun."
+  ],
+  "e": "The passage says the roots rise above the mud \"which let them breathe where the soil holds almost no air\".",
+  "a": 0
+ },
+ {
+  "s": 0,
+  "p": "mang",
+  "q": "Why does the author call mangroves \"nurseries for coastal fisheries\"?",
+  "o": [
+   "Fishermen plant seedlings there.",
+   "They produce food for fish.",
+   "Young fish and crabs hide among their roots.",
+   "They keep the water calm for boats."
+  ],
+  "e": "The passage says young fish and crabs hide among the roots, which is why they are nurseries.",
+  "a": 2
+ },
+ {
+  "s": 0,
+  "p": "mang",
+  "q": "According to the passage, why did many early replanting efforts fail?",
+  "o": [
+   "The seedlings were of the wrong colour.",
+   "Villagers cut them down.",
+   "Seedlings were planted where the tide never reached them.",
+   "The mud was too salty."
+  ],
+  "e": "The last sentence says seedlings \"were set where they were never flooded\".",
+  "a": 2
+ },
+ {
+  "s": 0,
+  "p": "mang",
+  "q": "The author's attitude towards replanting mangroves can best be described as:",
+  "o": [
+   "completely opposed",
+   "indifferent",
+   "supportive but realistic",
+   "unrealistically hopeful"
+  ],
+  "e": "The author notes the benefits but warns that \"a planted row of seedlings is not the same as a forest\".",
+  "a": 2
+ },
+ {
+  "s": 0,
+  "p": "rail",
+  "q": "According to the passage, why was the first railway planned?",
+  "o": [
+   "Only to carry pilgrims.",
+   "To help the freedom movement.",
+   "To carry newspapers.",
+   "To move goods such as cotton to the port and to move troops quickly."
+  ],
+  "e": "The passage says it was planned \"for goods as much as for passengers\", to move cotton and troops.",
+  "a": 3
+ },
+ {
+  "s": 0,
+  "p": "rail",
+  "q": "Which of the following is NOT stated in the passage?",
+  "o": [
+   "The first line was built mainly for pilgrims.",
+   "The first train ran from Bombay to Thane in April 1853.",
+   "Third-class carriages were crowded.",
+   "Railways carried news and ideas."
+  ],
+  "e": "The passage says the line was planned for goods and troops. Pilgrimage is mentioned only as a later use.",
+  "a": 0
+ },
+ {
+  "s": 0,
+  "p": "rail",
+  "q": "What irony does the author point out?",
+  "o": [
+   "A network built for the rulers' benefit helped the freedom movement spread.",
+   "A railway built for goods carried passengers.",
+   "Third-class carriages were more crowded than first class.",
+   "A train took an hour for 34 kilometres."
+  ],
+  "e": "The last sentence says the network built for the rulers' own benefit became a means for the freedom movement to spread.",
+  "a": 0
+ },
+ {
+  "s": 0,
+  "p": "rail",
+  "q": "What can be concluded about third-class travel from the passage?",
+  "o": [
+   "It was rare and expensive.",
+   "Many people travelled in crowded conditions because they needed to.",
+   "It was used only by the army.",
+   "It was used only for pilgrimage."
+  ],
+  "e": "The passage says carriages were crowded, yet people travelled for work, pilgrimage and trade.",
+  "a": 1
+ },
+ {
+  "s": 0,
+  "p": "rail",
+  "q": "In the passage, \"pilgrimage\" means:",
+  "o": [
+   "a journey for trade",
+   "a military march",
+   "a holiday trip",
+   "a journey to a holy place"
+  ],
+  "e": "A pilgrimage is a journey made to a holy place.",
+  "a": 3
+ },
+ {
+  "s": 0,
+  "q": "The sentence below contains an error. Choose the option that corrects it.<br><br>My brother and his friends was waiting at the gate.",
+  "o": [
+   "My brother and his friend was waiting at the gate.",
+   "My brother and his friends is waiting at the gate.",
+   "My brothers and his friends was waiting at the gate.",
+   "My brother and his friends were waiting at the gate."
+  ],
+  "e": "A plural subject (\"My brother and his friends\") takes \"were\".",
+  "a": 3
+ },
+ {
+  "s": 0,
+  "q": "Write the sentence in the past tense.<br><br>She writes a letter every week.",
+  "o": [
+   "She wrote a letter every week.",
+   "She has written a letter every week.",
+   "She writes a letter every week.",
+   "She is writing a letter every week."
+  ],
+  "e": "The simple past of \"writes\" is \"wrote\".",
+  "a": 0
+ },
+ {
+  "s": 0,
+  "q": "Choose the correct option.<br><br>The recipe needs two ___ of sugar.",
+  "o": [
+   "spoonful",
+   "spoons full",
+   "spoonfuls",
+   "spoonsful"
+  ],
+  "e": "The correct plural is \"spoonfuls\".",
+  "a": 2
+ },
+ {
+  "s": 0,
+  "q": "The underlined word must be replaced to form a correct sentence. Select the word to replace it.<br><br>The principal, along with the teachers, <u>are</u> planning a trip.",
+  "o": [
+   "were",
+   "is",
+   "am",
+   "be"
+  ],
+  "e": "The subject is \"The principal\". \"Along with the teachers\" does not make it plural, so the verb is \"is\".",
+  "a": 1
+ },
+ {
+  "s": 0,
+  "q": "Choose the option that fills the blanks best, in order.<br><br>Rahul wanted to (1) ___ for the race, so he (2) ___ every morning. On the day of the race, he (3) ___ the finish line first.",
+  "o": [
+   "(1) forget (2) rested (3) missed",
+   "(1) cancel (2) practised (3) crossed",
+   "(1) prepare (2) ignored (3) crossed",
+   "(1) prepare (2) practised (3) crossed"
+  ],
+  "e": "He wanted to prepare, so he practised, and then he crossed the line first.",
+  "a": 3
+ },
+ {
+  "s": 0,
+  "q": "Select the word that best fits both the meaning and the tone of the sentence.<br><br>Although the instructions looked ___, the experiment went wrong in the first five minutes.",
+  "o": [
+   "impossible",
+   "simple",
+   "hostile",
+   "confusing"
+  ],
+  "e": "\"Although … looked simple, … went wrong\" gives the contrast the sentence needs.",
+  "a": 1
+ },
+ {
+  "s": 0,
+  "q": "Choose the option closest in meaning to the sentence below.<br><br>Only a few of the students who applied were given a seat in the hostel.",
+  "o": [
+   "A small number of the applicants got hostel seats.",
+   "Most applicants got hostel seats.",
+   "No applicant got a hostel seat.",
+   "Students did not want hostel seats."
+  ],
+  "e": "\"Only a few\" means a small number.",
+  "a": 0
+ },
+ {
+  "s": 0,
+  "q": "The sentences below, when put in the correct order, form a logical paragraph. Choose the best order.<br><br><b>A.</b> The shopkeeper was surprised and returned the money.<br><b>B.</b> While paying the bill, Kiran noticed that he had been given extra change.<br><b>C.</b> He walked back and told the shopkeeper.<br><b>D.</b> Kiran had gone to the market to buy a school bag.",
+  "o": [
+   "B, D, C, A",
+   "D, C, B, A",
+   "A, D, B, C",
+   "D, B, C, A"
+  ],
+  "e": "Setting (D), the event (B), his action (C), the reaction (A).",
+  "a": 3
+ },
+ {
+  "s": 0,
+  "q": "Choose the correct option.<br><br>She is good ___ mathematics.",
+  "o": [
+   "in",
+   "on",
+   "at",
+   "with"
+  ],
+  "e": "The correct phrase is \"good at\" a subject.",
+  "a": 2
+ },
+ {
+  "s": 0,
+  "q": "Choose the option closest to the opposite of \"ancient\".",
+  "o": [
+   "old",
+   "modern",
+   "historic",
+   "rare"
+  ],
+  "e": "Ancient means very old. The opposite is modern.",
+  "a": 1
+ },
+ {
+  "s": 1,
+  "q": "A survey of 2.4 million students reports that 35% prefer online classes. Approximately how many students prefer online classes?",
+  "o": [
+   "84 lakh",
+   "0.84 lakh",
+   "8.4 lakh",
+   "24 lakh"
+  ],
+  "e": "35% of 2.4 million = 0.84 million. 1 million = 10 lakh, so 0.84 million = 8.4 lakh.",
+  "a": 2
+ },
+ {
+  "s": 1,
+  "q": "A sprinter runs 100 metres in 12.5 seconds. What was her average speed?",
+  "o": [
+   "8 seconds/metre",
+   "12.5 metres/second",
+   "8 metres/second",
+   "1.25 metres/second"
+  ],
+  "e": "Speed = distance ÷ time = 100 ÷ 12.5 = 8 metres per second. (Seconds per metre is not a speed.)",
+  "a": 2
+ },
+ {
+  "s": 1,
+  "q": "Which of the following is in decreasing order?",
+  "o": [
+   "1/7, 2/9, 3/11",
+   "2/9, 3/11, 1/7",
+   "3/11, 2/9, 1/7",
+   "1/7, 3/11, 2/9"
+  ],
+  "e": "As decimals: 3/11 ≈ 0.27, 2/9 ≈ 0.22, 1/7 ≈ 0.14. Decreasing: 3/11, 2/9, 1/7.",
+  "a": 2
+ },
+ {
+  "s": 1,
+  "q": "A bus travelling at 60 km/h stops after three and a half hours due to a breakdown. The destination is 40 km from that spot. What is the distance between the starting point and the destination?",
+  "o": [
+   "250 km",
+   "210 km",
+   "220 km",
+   "170 km"
+  ],
+  "e": "Distance travelled = 60 × 3.5 = 210 km. Total = 210 + 40 = 250 km.",
+  "a": 0
+ },
+ {
+  "s": 1,
+  "q": "A sign says: \"Average depth of this pond is 1.2 metres.\" A child who is 1.4 metres tall wants to wade across. Should the child try?",
+  "o": [
+   "No, because some parts of the pond may be deeper than 1.4 metres",
+   "Yes, because the child is taller than the average depth",
+   "Yes, because the pond is shallow everywhere",
+   "No, because the average depth is more than the child's height"
+  ],
+  "e": "An average hides variation. Some parts can be much deeper than 1.2 m, and the child's height is only 1.4 m.",
+  "a": 0
+ },
+ {
+  "s": 1,
+  "q": "Machine A takes 15 minutes to print 60 pages. Machine B is three times as fast as Machine A. How long does Machine B take to print 180 pages?",
+  "o": [
+   "45 minutes",
+   "15 minutes",
+   "5 minutes",
+   "30 minutes"
+  ],
+  "e": "A prints 4 pages a minute. B prints 12 pages a minute. 180 ÷ 12 = 15 minutes.",
+  "a": 1
+ },
+ {
+  "s": 1,
+  "q": "The simple interest on a sum for 3 years at 5% per annum is ₹1,800. What is the sum?",
+  "o": [
+   "₹12,000",
+   "₹9,000",
+   "₹6,000",
+   "₹10,000"
+  ],
+  "e": "SI = P × R × T ÷ 100. 1,800 = P × 5 × 3 ÷ 100 = 0.15P, so P = ₹12,000.",
+  "a": 0
+ },
+ {
+  "s": 1,
+  "q": "A batter scored 62 runs. The highest individual score in the match was about 120% of this. It is close to:",
+  "o": [
+   "70 runs",
+   "74 runs",
+   "78 runs",
+   "82 runs"
+  ],
+  "e": "120% of 62 = 1.2 × 62 = 74.4, which is close to 74.",
+  "a": 1
+ },
+ {
+  "s": 1,
+  "q": "A train runs at 108 km/h. Its speed in metres per second is:",
+  "o": [
+   "30",
+   "25",
+   "35",
+   "40"
+  ],
+  "e": "Multiply by 5/18: 108 × 5/18 = 30 m/s.",
+  "a": 0
+ },
+ {
+  "s": 1,
+  "q": "A baker sells eggs only in trays of 30. A caterer needs 100 eggs. How many trays should be bought?",
+  "o": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "e": "100 ÷ 30 = 3.3, and a partial tray cannot be bought, so 4 trays.",
+  "a": 3
+ },
+ {
+  "s": 1,
+  "q": "\"A cat is not a bird.\" This means the same as:",
+  "o": [
+   "Not all cats are birds",
+   "Some cats are birds",
+   "Some cats are not birds",
+   "No cat is a bird"
+  ],
+  "e": "The sentence speaks of cats in general: no cat is a bird.",
+  "a": 3
+ },
+ {
+  "s": 1,
+  "q": "If A is necessary for B, it means B cannot be true unless A is true. If A is sufficient for B, it means A being true guarantees that B is true. Keeping this in mind: a teacher says, \"If you copy the answer from a book, you will get zero.\" Which is meant?",
+  "o": [
+   "Copying is a necessary condition for getting zero.",
+   "Copying is both necessary and sufficient for getting zero.",
+   "Copying is neither necessary nor sufficient for getting zero.",
+   "Copying is a sufficient condition for getting zero."
+  ],
+  "e": "Copying guarantees zero (sufficient). Other things might also give zero, so copying is not stated to be necessary.",
+  "a": 3
+ },
+ {
+  "s": 1,
+  "q": "In a town, 70% of residents own a TV, 50% own a fridge and 40% own an air cooler. Among TV owners, 60% also own a fridge, and among fridge owners, 40% also own an air cooler. Which of the following must be true?",
+  "o": [
+   "Every resident owns all three",
+   "More than 25% of residents own none of the three",
+   "Fewer than 40% of residents own two or more of these",
+   "Some residents own all three"
+  ],
+  "e": "TV and fridge: 42% (60% of 70). Fridge and cooler: 20% (40% of 50). Within the 50% with a fridge, 42 + 20 = 62 exceeds 50, so at least 12% own all three. At least 42% own two items, so the last option is false. Residents with none are at most 22%, so the third is false.",
+  "a": 3
+ },
+ {
+  "s": 1,
+  "q": "A blue circle represents all rectangles and an orange circle represents all squares. Which picture best shows how these two groups are related?",
+  "o": [
+   "<svg viewBox=\"0 0 100 80\" width=\"110\" height=\"88\" style=\"max-width:100%;height:auto;display:block\" aria-hidden=\"true\"><circle cx=\"48\" cy=\"40\" r=\"15\" style=\"fill:var(--c1);fill-opacity:.4;stroke:var(--c1)\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"40\" r=\"34\" style=\"fill:var(--c3);fill-opacity:.4;stroke:var(--c3)\" stroke-width=\"1.5\"/></svg>",
+   "<svg viewBox=\"0 0 100 80\" width=\"110\" height=\"88\" style=\"max-width:100%;height:auto;display:block\" aria-hidden=\"true\"><circle cx=\"36\" cy=\"40\" r=\"26\" style=\"fill:var(--c1);fill-opacity:.4;stroke:var(--c1)\" stroke-width=\"1.5\"/><circle cx=\"62\" cy=\"40\" r=\"26\" style=\"fill:var(--c3);fill-opacity:.4;stroke:var(--c3)\" stroke-width=\"1.5\"/></svg>",
+   "<svg viewBox=\"0 0 100 80\" width=\"110\" height=\"88\" style=\"max-width:100%;height:auto;display:block\" aria-hidden=\"true\"><circle cx=\"26\" cy=\"40\" r=\"20\" style=\"fill:var(--c1);fill-opacity:.4;stroke:var(--c1)\" stroke-width=\"1.5\"/><circle cx=\"72\" cy=\"40\" r=\"20\" style=\"fill:var(--c3);fill-opacity:.4;stroke:var(--c3)\" stroke-width=\"1.5\"/></svg>",
+   "<svg viewBox=\"0 0 100 80\" width=\"110\" height=\"88\" style=\"max-width:100%;height:auto;display:block\" aria-hidden=\"true\"><circle cx=\"48\" cy=\"40\" r=\"34\" style=\"fill:var(--c1);fill-opacity:.4;stroke:var(--c1)\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"44\" r=\"15\" style=\"fill:var(--c3);fill-opacity:.4;stroke:var(--c3)\" stroke-width=\"1.5\"/></svg>"
+  ],
+  "e": "Every square is a rectangle, but not every rectangle is a square. So the squares circle sits fully inside the rectangles circle.",
+  "a": 3
+ },
+ {
+  "s": 1,
+  "q": "A hobby club has the following facts. 1. Every member of the Chess group must be a club member. 2. Every member of the Quiz group must be a club member. 3. A person can be in both the Chess and the Quiz groups. 4. Every Debater must be in the Chess group, the Quiz group, or both. 5. Club members need not be in any group. Which of the following must be true?",
+  "o": [
+   "If someone is in the Chess group, they are a Debater",
+   "If someone is a Debater and in the Quiz group, they are a club member",
+   "No Debater is in the Chess group",
+   "Every club member is in the Chess group or the Quiz group"
+  ],
+  "e": "Anyone in the Quiz group is a club member (fact 2). The other options contradict or go beyond the facts.",
+  "a": 1
+ },
+ {
+  "s": 1,
+  "g": "absent",
+  "q": "Approximately how many of the 5,000 students were absent because of family work?",
+  "o": [
+   "1,250",
+   "2,000",
+   "750",
+   "125"
+  ],
+  "e": "25% of 5,000 = 1,250.",
+  "a": 0
+ },
+ {
+  "s": 1,
+  "g": "travel",
+  "q": "The pie chart shows how 20 students travel to school. It is given that the smallest category got 5% of the votes. Which category is it?",
+  "o": [
+   "Car",
+   "Walking",
+   "Other",
+   "Bicycle"
+  ],
+  "e": "The smallest slice is \"Other\".",
+  "a": 2
+ },
+ {
+  "s": 1,
+  "g": "enrol",
+  "q": "In which year was the difference between girls' and boys' enrolment the highest?",
+  "o": [
+   "2017–18",
+   "2020–21",
+   "2016–17",
+   "2021–22"
+  ],
+  "e": "Gaps (boys − girls): 0.4, 0.5, 0.0, 0.2, 0.6, 0.3. The highest is 2020–21.",
+  "a": 1
+ },
+ {
+  "s": 1,
+  "g": "enrol",
+  "q": "In which year was the difference between girls' and boys' enrolment the lowest?",
+  "o": [
+   "2019–20",
+   "2021–22",
+   "2018–19",
+   "2016–17"
+  ],
+  "e": "In 2018–19, both were 76.9, so the gap was zero.",
+  "a": 2
+ },
+ {
+  "s": 1,
+  "q": "Find the mode of the 5 values: 5, 8, 8, 12, 15.",
+  "o": [
+   "5",
+   "8",
+   "9.6",
+   "12"
+  ],
+  "e": "The mode is the value that appears most often: 8. (9.6 is the mean.)",
+  "a": 1
+ },
+ {
+  "s": 2,
+  "q": "A man walks 7 km north, then 12 km east, and then 2 km south. How far is he from his starting point?",
+  "o": [
+   "12 km",
+   "17 km",
+   "13 km",
+   "21 km"
+  ],
+  "e": "Net north = 7 − 2 = 5 km. East = 12 km. Distance = √(5² + 12²) = 13 km.",
+  "a": 2
+ },
+ {
+  "s": 2,
+  "q": "A bag has 5 pens, of which 2 have dried up and 3 work. Two pens are picked at random, one after the other, without replacement. What is the probability that both work?",
+  "o": [
+   "9/25",
+   "3/10",
+   "3/5",
+   "1/10"
+  ],
+  "e": "C(3,2) ÷ C(5,2) = 3/10. Or 3/5 × 2/4 = 3/10.",
+  "a": 1
+ },
+ {
+  "s": 2,
+  "q": "A metal spoon and a wooden spoon are left in a pot of hot soup. After a few minutes the handle of the metal spoon feels hotter. Why?",
+  "o": [
+   "Metal has a lower temperature than wood",
+   "Wood absorbs heat from the metal",
+   "Metal is heavier than wood",
+   "Metals conduct heat better than wood"
+  ],
+  "e": "Heat travels up the metal handle faster because metals are good conductors, while wood is a poor conductor.",
+  "a": 3
+ },
+ {
+  "s": 2,
+  "q": "A taxi charges a fixed ₹50 for the first 3 km, and ₹12 for every additional kilometre. Which graph best shows the fare against distance?",
+  "o": [
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,52.7 58.8,52.7 140.0,8.0\"/></svg>",
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,90.0 140.0,18.4\"/></svg>",
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,52.7 140.0,52.7\"/></svg>",
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,90.0 58.8,52.7 140.0,52.7\"/></svg>"
+  ],
+  "e": "The fare is flat at ₹50 up to 3 km, then rises steadily with distance. That is a flat line followed by a rising line.",
+  "a": 0
+ },
+ {
+  "s": 2,
+  "q": "A small pot and a large pot of the same shape and material are filled with hot tea. Which cools faster, and why?",
+  "o": [
+   "The small pot, because it has a larger surface area compared with its volume",
+   "The large pot, because it holds more tea",
+   "The large pot, because it has a larger surface area",
+   "Both cool at the same rate, since they are the same shape"
+  ],
+  "e": "Heat is lost through the surface. A small object has a larger surface-area-to-volume ratio, so it loses heat faster relative to its content.",
+  "a": 0
+ },
+ {
+  "s": 2,
+  "q": "In the first 10 overs of a 50-over match, the run rate was only 4. What run rate is needed in the remaining 40 overs to reach a target of 240 runs?",
+  "o": [
+   "5",
+   "5.5",
+   "4.5",
+   "6"
+  ],
+  "e": "Runs scored = 10 × 4 = 40. Runs needed = 240 − 40 = 200. Rate = 200 ÷ 40 = 5.",
+  "a": 0
+ },
+ {
+  "s": 2,
+  "q": "40% of the students in a college study science. One in every eight science students studies chemistry. Given that a student studies science, what is the probability that the student studies chemistry?",
+  "o": [
+   "1/20",
+   "1/8",
+   "1/5",
+   "2/5"
+  ],
+  "e": "The condition is \"studies science\", so the 40% is not needed. The probability is 1/8.",
+  "a": 1
+ },
+ {
+  "s": 2,
+  "q": "There are 12 identical bricks. Statement I: Each brick weighs less than 5 kg. Statement II: The total weight of 5 bricks is 8 kg more than the total weight of 3 bricks. Which of the following is true?",
+  "o": [
+   "We can find the total weight with Statement II, but not with Statement I",
+   "We can find the total weight with Statement I, but not with Statement II",
+   "Either statement alone is enough",
+   "Neither statement alone is enough"
+  ],
+  "e": "Statement II means 2 bricks weigh 8 kg, so each is 4 kg, and the total is 48 kg. Statement I gives only an upper limit.",
+  "a": 0
+ },
+ {
+  "s": 2,
+  "q": "A cup of hot tea at 90 °C is left in a room at 25 °C. Which graph best shows the tea's temperature over 14 minutes?",
+  "o": [
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,16.2 140.0,81.8\"/></svg>",
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,16.2 75.0,16.2 140.0,69.5\"/></svg>",
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,16.2 28.6,40.8 47.1,53.1 65.7,60.5 84.3,64.6 102.9,67.0 121.4,68.3 140.0,69.1\"/></svg>",
+   "<svg viewBox=\"0 0 150 100\" width=\"150\" height=\"100\" style=\"max-width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M10 8V90H140\" fill=\"none\" style=\"stroke:var(--muted)\" stroke-width=\"1.5\"/><polyline fill=\"none\" style=\"stroke:var(--accent)\" stroke-width=\"2\" stroke-linejoin=\"round\" points=\"10.0,69.5 140.0,16.2\"/></svg>"
+  ],
+  "e": "The tea cools quickly at first, when it is much hotter than the room, and then more slowly, levelling off near 25 °C. It does not fall below room temperature.",
+  "a": 2
+ },
+ {
+  "s": 2,
+  "q": "Two empty open tanks are left out in the rain. Tank A measures 2 cm × 3 cm × 5 cm and tank B measures 4 cm × 6 cm × 5 cm (length × width × height). After the rain stops, tank A holds 9 cm³ of water. How much water does tank B hold? (Neither tank overflows.)",
+  "o": [
+   "9 cm³",
+   "36 cm³",
+   "18 cm³",
+   "72 cm³"
+  ],
+  "e": "Rain fills both to the same depth. Tank A: base 6 cm², so depth = 9 ÷ 6 = 1.5 cm. Tank B: base 24 cm², so volume = 24 × 1.5 = 36 cm³.",
+  "a": 1
+ },
+ {
+  "s": 2,
+  "q": "Estimate the order of magnitude of the number of seconds in one day.",
+  "o": [
+   "10³",
+   "10⁵",
+   "10⁴",
+   "10⁶"
+  ],
+  "e": "24 × 60 × 60 = 86,400 s, which is closest to 10⁵.",
+  "a": 1
+ },
+ {
+  "s": 2,
+  "q": "The total dissolved solids (TDS) of a water sample is 500 mg/L. After treatment it falls to 40 mg/L. By what percentage has the TDS been reduced?",
+  "o": [
+   "8%",
+   "85%",
+   "92%",
+   "95%"
+  ],
+  "e": "Reduction = 460 mg/L. 460 ÷ 500 × 100 = 92%. (8% is what remains.)",
+  "a": 2
+ },
+ {
+  "s": 2,
+  "q": "The sea level at a port rose by 18 cm between 1900 and 2020. What is the average rise per decade?",
+  "o": [
+   "0.15 cm",
+   "15 cm",
+   "6 cm",
+   "1.5 cm"
+  ],
+  "e": "1900 to 2020 is 120 years = 12 decades. 18 ÷ 12 = 1.5 cm per decade.",
+  "a": 3
+ },
+ {
+  "s": 2,
+  "g": "carbon",
+  "q": "How many times more carbon does a tropical forest store per hectare than a boreal forest?",
+  "o": [
+   "About 12 times",
+   "About 30 times",
+   "About 60 times",
+   "About 2 times"
+  ],
+  "e": "120 ÷ 62 is about 2.",
+  "a": 3
+ },
+ {
+  "s": 2,
+  "q": "A person walks uphill at 3 km/h and comes down the same path at 6 km/h. What is her average speed for the whole trip?",
+  "o": [
+   "4.5 km/h",
+   "3.5 km/h",
+   "5 km/h",
+   "4 km/h"
+  ],
+  "e": "Let the path be 6 km. Time = 2 h + 1 h = 3 h. Total distance = 12 km. Average = 12 ÷ 3 = 4 km/h.",
+  "a": 3
+ },
+ {
+  "s": 2,
+  "q": "In a loaded six-sided die, the probability of rolling an odd number is twice the probability of rolling an even number. Each even number is equally likely, and each odd number is equally likely. What is the probability of rolling a 5?",
+  "o": [
+   "2/9",
+   "1/9",
+   "1/6",
+   "1/3"
+  ],
+  "e": "P(even) = x and P(odd) = 2x, so 3x = 1 and x = 1/3. P(odd) = 2/3, shared among three odd numbers, so P(5) = 2/9.",
+  "a": 0
+ },
+ {
+  "s": 2,
+  "q": "The average of four numbers is 25. Which of the following is guaranteed to be true?",
+  "o": [
+   "All four numbers are 25",
+   "At least two numbers are more than 25",
+   "If one number is more than 25, another must be less than 25",
+   "No number is more than 25"
+  ],
+  "e": "The numbers must balance around 25. If one is above 25, the total is still 100, so another must be below 25. The other options need not hold.",
+  "a": 2
+ },
+ {
+  "s": 2,
+  "q": "Water flows through a pipe at a steady speed. A second pipe has twice the radius, and the water flows at the same speed. How many times as much water does the second pipe deliver each second?",
+  "o": [
+   "2",
+   "4",
+   "8",
+   "6"
+  ],
+  "e": "The flow is proportional to the cross-sectional area, πr². Doubling r multiplies the area by 4.",
+  "a": 1
+ },
+ {
+  "s": 2,
+  "q": "A courier goes from one corner of a grid of streets to the opposite corner. The courier must make exactly 3 moves to the right and 3 moves up, in any order. In how many different ways can this be done?",
+  "o": [
+   "6",
+   "9",
+   "20",
+   "12"
+  ],
+  "e": "Choose which 3 of the 6 moves are \"up\": C(6,3) = 20.",
+  "a": 2
+ },
+ {
+  "s": 2,
+  "q": "Six friends A, B, C, D, E and F sit around a round table, all facing the centre. (i) A sits next to B. (ii) C sits directly opposite A. (iii) D sits next to C. Which of the following is impossible?",
+  "o": [
+   "B sits next to D",
+   "E sits opposite B",
+   "F sits next to C",
+   "D sits next to A"
+  ],
+  "e": "Number the seats 1 to 6. Put A in seat 1, so C is in seat 4. D is in seat 3 or 5, and neither is next to seat 1. So D cannot be next to A. The others are possible.",
+  "a": 3
+ }
+];
+</script>
+
+<script>
+(function(){
+const KEY='apu-chem-mock-10-paper-v1';
+const TOTAL_MS=3*60*60*1000;
+const N=Q.length;
+const $=id=>document.getElementById(id);
+let S=null,timer=null,filter='all';
+
+/* passage ranges, e.g. "questions 1-5" */
+const PR={};
+Q.forEach((q,i)=>{if(q.p){if(!PR[q.p])PR[q.p]=[i,i];else PR[q.p][1]=i;}});
+
+function sGet(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
+function sSet(){try{localStorage.setItem(KEY,JSON.stringify({ans:S.ans,flag:S.flag,cur:S.cur,startAt:S.startAt,endAt:S.endAt}))}catch(e){}}
+function sDel(){try{localStorage.removeItem(KEY)}catch(e){}}
+function hms(ms){ms=Math.max(0,ms);const t=Math.floor(ms/1000);const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return h+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
+function show(id){['start','exam','result'].forEach(x=>{$(x).hidden=(x!==id)});window.scrollTo(0,0);}
+function answered(){return S.ans.filter(x=>x>=0).length;}
+
+function tableHTML(k){
+  const t=TABLES[k];
+  return `<div class="tbl-wrap"><table class="dt"><caption>${t.caption}</caption><thead><tr>${t.head.map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,j)=>j?`<td class="num">${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function lineSVG(o,small){
+  const W=small?150:360,H=small?100:220,L=small?10:46,R=10,T=small?8:12,B=small?10:38;
+  const y0=o.ymin||0,y1=o.ymax,x1=o.xmax;
+  const X=x=>L+(W-L-R)*x/x1,Y=y=>H-B-(H-B-T)*(y-y0)/(y1-y0);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="max-width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" ${small?'aria-hidden="true"':''}>`;
+  if(!small){
+    (o.yticks||[]).forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" style="stroke:var(--line)" stroke-width="1"/><text x="${L-6}" y="${(Y(v)+3).toFixed(1)}" text-anchor="end" style="fill:var(--muted);font-size:10px">${v}</text>`});
+    (o.xticks||[]).forEach(v=>{s+=`<text x="${X(v).toFixed(1)}" y="${H-B+14}" text-anchor="middle" style="fill:var(--muted);font-size:10px">${v}</text>`});
+    if(o.xl)s+=`<text x="${((L+W-R)/2).toFixed(1)}" y="${H-4}" text-anchor="middle" style="fill:var(--muted);font-size:11px">${o.xl}</text>`;
+    if(o.yl){const cy=((T+H-B)/2).toFixed(1);s+=`<text x="10" y="${cy}" text-anchor="middle" transform="rotate(-90 10 ${cy})" style="fill:var(--muted);font-size:11px">${o.yl}</text>`;}
+  }
+  s+=`<path d="M${L} ${T}V${H-B}H${W-R}" fill="none" style="stroke:var(--muted)" stroke-width="1.5"/>`;
+  s+=`<polyline fill="none" style="stroke:var(--accent)" stroke-width="${small?2:2.5}" stroke-linejoin="round" points="${o.pts.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')}"/>`;
+  (o.marks||[]).forEach(m=>{s+=`<circle cx="${X(m[0]).toFixed(1)}" cy="${Y(m[1]).toFixed(1)}" r="3.5" style="fill:var(--accent)"/><text x="${(X(m[0])+(m[3]===undefined?6:m[3])).toFixed(1)}" y="${(Y(m[1])+(m[4]===undefined?-6:m[4])).toFixed(1)}" style="fill:var(--ink);font-size:12px;font-weight:600">${m[2]}</text>`});
+  return s+'</svg>';
+}
+
+function graphHTML(k){
+  const g=GRAPHS[k];
+  if(g.type==='line'){
+    return `<figure class="gr" role="img" aria-label="${g.caption}"><figcaption>${g.caption}</figcaption>${lineSVG(g)}</figure>`;
+  }
+  if(g.type==='pie'){
+    let acc=0;const stops=g.data.map((d,i)=>{const a=acc;acc+=d[1];return `var(--c${i+1}) ${a}% ${acc}%`;}).join(',');
+    const lab=g.caption+': '+g.data.map(d=>d[0]+(g.hide?'':' '+d[1]+'%')).join(', ');
+    return `<figure class="gr" role="img" aria-label="${lab}"><figcaption>${g.caption}</figcaption><div class="pie-wrap"><div class="pie" style="background:conic-gradient(${stops})"></div><ul class="pie-leg">${g.data.map((d,i)=>`<li><i style="background:var(--c${i+1})"></i><span>${d[0]}</span>${g.hide?'':`<b>${d[1]}%</b>`}</li>`).join('')}</ul></div></figure>`;
+  }
+  if(g.type==='group'){
+    const mx=Math.max.apply(null,[].concat.apply([],g.data.map(d=>d.slice(1))));
+    const cols=['var(--c1)','var(--c3)'];
+    const lab=g.caption+': '+g.data.map(d=>d[0]+' ('+g.series.map((s,i)=>s+' '+d[i+1]).join(', ')+')').join('; ');
+    return `<figure class="gr" role="img" aria-label="${lab}"><figcaption>${g.caption}</figcaption><div class="gr-key">${g.series.map((s,i)=>`<span><i style="background:${cols[i]}"></i>${s}</span>`).join('')}</div>${g.data.map(d=>`<div class="gg"><span class="gr-l">${d[0]}</span><div class="gg-b">${g.series.map((s,i)=>`<div class="gg-r"><span class="gr-t"><span class="gr-b" style="width:${((d[i+1]-(g.min||0))/(mx-(g.min||0))*100).toFixed(1)}%;background:${cols[i]}"></span></span><span class="gr-v">${g.dec!==undefined?d[i+1].toFixed(g.dec):d[i+1]}</span></div>`).join('')}</div></div>`).join('')}</figure>`;
+  }
+  const mx=Math.max.apply(null,g.data.map(d=>d[1]));
+  const lab=g.caption+': '+g.data.map(d=>d[0]+' '+d[1]).join(', ');
+  return `<figure class="gr" role="img" aria-label="${lab}"><figcaption>${g.caption}</figcaption>${g.data.map(d=>`<div class="gr-row"><span class="gr-l">${d[0]}</span><span class="gr-t"><span class="gr-b" style="width:${(d[1]/mx*100).toFixed(1)}%"></span></span><span class="gr-v">${d[1]}</span></div>`).join('')}</figure>`;
+}
+function passageHTML(key){
+  const r=PR[key];
+  return `<div class="passage"><p class="plabel">${PASSAGES[key].title} · questions ${r[0]+1}–${r[1]+1}</p><p>${PASSAGES[key].text}</p></div>`;
+}
+
+/* ---------- Start ---------- */
+function renderStart(){
+  const saved=sGet();
+  const ok=saved&&Array.isArray(saved.ans)&&saved.ans.length===N&&saved.endAt>Date.now();
+  if(saved&&!ok)sDel();
+  $('resumeBox').hidden=!ok;
+  $('startActions').hidden=!!ok;
+  if(ok){
+    const a=saved.ans.filter(x=>x>=0).length;
+    $('resumeText').textContent='You have a test in progress: '+a+' of '+N+' answered, '+hms(saved.endAt-Date.now())+' left.';
+  }
+}
+function begin(resume){
+  if(resume){
+    const sv=sGet();
+    S={ans:sv.ans,flag:sv.flag||Array(N).fill(false),cur:Math.min(N-1,Math.max(0,sv.cur||0)),startAt:sv.startAt,endAt:sv.endAt,done:false};
+  }else{
+    const now=Date.now();
+    S={ans:Array(N).fill(-1),flag:Array(N).fill(false),cur:0,startAt:now,endAt:now+TOTAL_MS,done:false};
+    sSet();
+  }
+  show('exam');
+  drawAll();
+  clearInterval(timer);
+  timer=setInterval(tick,1000);
+  tick();
+}
+
+/* ---------- Exam ---------- */
+function tick(){
+  if(!S||S.done)return;
+  const left=S.endAt-Date.now();
+  if(left<=0){finish(true);return;}
+  const t=$('timer');
+  t.textContent=hms(left);
+  t.classList.toggle('warn',left<10*60*1000);
+}
+function renderQ(){
+  const i=S.cur,q=Q[i];
+  let h=`<div class="qmeta"><span>Question ${i+1} of ${N} · ${SECTIONS[q.s].name}</span><button type="button" class="flagbtn${S.flag[i]?' on':''}" id="flagBtn" aria-pressed="${S.flag[i]?'true':'false'}">${S.flag[i]?'Marked for review':'Mark for review'}</button></div>`;
+  if(q.p)h+=passageHTML(q.p);
+  if(q.t)h+=tableHTML(q.t);
+  if(q.g)h+=graphHTML(q.g);
+  h+=`<p class="qtext">${q.q}</p><div class="opts" role="radiogroup" aria-label="Answer options">`;
+  q.o.forEach((o,k)=>{
+    h+=`<label class="opt${S.ans[i]===k?' sel':''}"><input type="radio" name="opt" value="${k}"${S.ans[i]===k?' checked':''}><span class="key">${'ABCD'[k]}</span><span class="txt">${o}</span></label>`;
+  });
+  h+=`</div><div class="qfoot"><button type="button" class="linkbtn" id="clearBtn"${S.ans[i]<0?' disabled':''}>Clear answer</button></div>`;
+  $('qCard').innerHTML=h;
+}
+function renderTabs(){
+  $('tabs').innerHTML=SECTIONS.map((sec,si)=>{
+    let a=0;for(let i=sec.from;i<=sec.to;i++)if(S.ans[i]>=0)a++;
+    const on=Q[S.cur].s===si;
+    return `<button type="button" class="tab${on?' on':''}" data-s="${si}"${on?' aria-current="true"':''}>${sec.short}<span class="cnt">${a}/${sec.to-sec.from+1}</span></button>`;
+  }).join('');
+}
+function renderPal(){
+  let h='';
+  SECTIONS.forEach(sec=>{
+    h+=`<div class="pal-sec"><p class="pal-title">${sec.name}</p><div class="pal-grid">`;
+    for(let i=sec.from;i<=sec.to;i++){
+      const c=['pn'];
+      if(S.ans[i]>=0)c.push('ans');
+      if(S.flag[i])c.push('flag');
+      if(i===S.cur)c.push('cur');
+      h+=`<button type="button" class="${c.join(' ')}" data-i="${i}" aria-label="Question ${i+1}${S.ans[i]>=0?', answered':', not answered'}${S.flag[i]?', marked for review':''}">${i+1}</button>`;
+    }
+    h+='</div></div>';
+  });
+  $('pal').innerHTML=h;
+}
+function updateCounts(){$('ansCount').textContent=answered()+' of '+N+' answered';}
+function updateNav(){
+  $('prevBtn').disabled=S.cur===0;
+  $('nextBtn').textContent=S.cur===N-1?'Finish':'Next';
+}
+function drawAll(){renderQ();renderTabs();renderPal();updateCounts();updateNav();}
+function afterChange(){renderTabs();renderPal();updateCounts();sSet();}
+function go(i){S.cur=Math.max(0,Math.min(N-1,i));drawAll();sSet();window.scrollTo(0,0);}
+function pick(k){
+  if(k>=Q[S.cur].o.length)return;
+  S.ans[S.cur]=k;
+  document.querySelectorAll('#qCard .opt').forEach((l,j)=>{l.classList.toggle('sel',j===k);l.querySelector('input').checked=(j===k);});
+  $('clearBtn').disabled=false;
+  afterChange();
+}
+function openConfirm(){
+  const a=answered(),f=S.flag.filter(Boolean).length;
+  $('cBody').innerHTML=`You have answered <strong>${a}</strong> of ${N} questions. <strong>${N-a}</strong> ${N-a===1?'is':'are'} unanswered${f?` and <strong>${f}</strong> ${f===1?'is':'are'} marked for review`:''}. Time left: <strong>${hms(S.endAt-Date.now())}</strong>. You cannot change answers after submitting.`;
+  $('confirm').hidden=false;
+  $('keepBtn').focus();
+}
+
+/* ---------- Result ---------- */
+function finish(auto){
+  clearInterval(timer);
+  S.done=true;
+  sDel();
+  $('confirm').hidden=true;
+  renderResult(auto);
+  show('result');
+}
+function renderResult(auto){
+  const sc=SECTIONS.map(()=>0);
+  let correct=0,wrong=0,skip=0;
+  Q.forEach((q,i)=>{
+    if(S.ans[i]<0)skip++;
+    else if(S.ans[i]===q.a){correct++;sc[q.s]++;}
+    else wrong++;
+  });
+  $('autoBanner').hidden=!auto;
+  $('scoreBig').textContent=correct+' / '+N;
+  $('scorePct').textContent=Math.round(correct/N*100)+'%';
+  const used=Math.min(Date.now(),S.endAt)-S.startAt;
+  $('stats').innerHTML=`<div><dt>Correct</dt><dd>${correct}</dd></div><div><dt>Wrong</dt><dd>${wrong}</dd></div><div><dt>Skipped</dt><dd>${skip}</dd></div><div><dt>Time used</dt><dd>${hms(used)}</dd></div>`;
+  $('secBars').innerHTML=SECTIONS.map((sec,si)=>{
+    const tot=sec.to-sec.from+1;
+    return `<div class="secrow"><span>${sec.name}</span><span class="v">${sc[si]} / ${tot}</span><div class="track"><div class="fill" style="width:${Math.round(sc[si]/tot*100)}%"></div></div></div>`;
+  }).join('');
+  let w=0;sc.forEach((v,i)=>{if(v<sc[w])w=i;});
+  const spread=Math.max(...sc)-Math.min(...sc);
+  $('focusLine').textContent=spread===0?'Your three sections scored evenly. Read the explanations for every question you missed.':'Focus next on '+SECTIONS[w].name+'. Start the review below with the questions you got wrong in that section.';
+  filter='all';
+  document.querySelectorAll('#filters button').forEach(b=>b.classList.toggle('on',b.dataset.f==='all'));
+  renderReview();
+}
+function renderReview(){
+  let h='',shown=0;
+  Q.forEach((q,i)=>{
+    const u=S.ans[i];
+    const st=u<0?'skip':(u===q.a?'ok':'bad');
+    if(filter!=='all'&&st!==filter)return;
+    shown++;
+    const label=st==='ok'?'Correct':(st==='bad'?'Wrong':'Skipped');
+    h+=`<article class="rv"><div class="rv-top"><strong>Question ${i+1}</strong><span>${SECTIONS[q.s].short}</span><span class="pill ${st}">${label}</span></div>`;
+    if(q.p)h+=`<details><summary>Show ${PASSAGES[q.p].title.split(' · ')[0].toLowerCase()}</summary>${passageHTML(q.p)}</details>`;
+    if(q.t)h+=tableHTML(q.t);
+    if(q.g)h+=graphHTML(q.g);
+    h+=`<p class="qtext">${q.q}</p><div class="opts">`;
+    q.o.forEach((o,k)=>{
+      let c='opt',tag='';
+      if(k===q.a){c+=' correct';tag=k===u?'Your answer · correct':'Correct answer';}
+      else if(k===u){c+=' wrong';tag='Your answer';}
+      h+=`<div class="${c}"><span class="key">${'ABCD'[k]}</span><span class="txt">${o}${tag?`<span class="tag">${tag}</span>`:''}</span></div>`;
+    });
+    h+=`</div><div class="expl"><b>Explanation.</b> ${q.e}</div></article>`;
+  });
+  $('review').innerHTML=shown?h:'<p class="empty">Nothing to show for this filter.</p>';
+}
+
+/* ---------- Events ---------- */
+$('startBtn').addEventListener('click',()=>begin(false));
+$('resumeBtn').addEventListener('click',()=>begin(true));
+$('freshBtn').addEventListener('click',()=>{sDel();begin(false);});
+$('qCard').addEventListener('change',e=>{if(e.target&&e.target.name==='opt')pick(+e.target.value);});
+$('qCard').addEventListener('click',e=>{
+  const t=e.target;
+  if(t.id==='flagBtn'){S.flag[S.cur]=!S.flag[S.cur];renderQ();afterChange();$('flagBtn').focus();}
+  else if(t.id==='clearBtn'){S.ans[S.cur]=-1;renderQ();afterChange();}
+});
+$('pal').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)go(+b.dataset.i);});
+$('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('[data-s]');if(!b)return;
+  const si=+b.dataset.s;
+  if(Q[S.cur].s!==si)go(SECTIONS[si].from);
+});
+$('prevBtn').addEventListener('click',()=>go(S.cur-1));
+$('nextBtn').addEventListener('click',()=>{if(S.cur===N-1)openConfirm();else go(S.cur+1);});
+$('submitBtn').addEventListener('click',openConfirm);
+$('submitBtn2').addEventListener('click',openConfirm);
+$('keepBtn').addEventListener('click',()=>{$('confirm').hidden=true;});
+$('doSubmit').addEventListener('click',()=>finish(false));
+$('retakeBtn').addEventListener('click',()=>{sDel();S=null;renderStart();show('start');});
+$('filters').addEventListener('click',e=>{
+  const b=e.target.closest('[data-f]');if(!b)return;
+  filter=b.dataset.f;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  renderReview();
+});
+document.addEventListener('keydown',e=>{
+  if(!S||S.done||$('exam').hidden)return;
+  if(!$('confirm').hidden){if(e.key==='Escape')$('confirm').hidden=true;return;}
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(['1','2','3','4'].indexOf(e.key)>=0){pick(+e.key-1);return;}
+  const t=e.target;
+  if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&!(t&&t.tagName==='INPUT')){
+    go(e.key==='ArrowRight'?S.cur+1:S.cur-1);
+  }
+});
+
+renderStart();
+show('start');
+})();
+</script>
+
+</body></html>
